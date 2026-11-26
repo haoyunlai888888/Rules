@@ -368,6 +368,12 @@ def gen_readme(data, order):
     lines.append("")
     lines.append("%s/tree/main/rule" % REPO)
     lines.append("")
+    lines.append("## 配置模板")
+    lines.append("")
+    lines.append("Surge 配置（已引用全部规则集，导入后把 [Proxy] 换成你自己的节点）：")
+    lines.append("")
+    lines.append("%s/config/Surge.conf" % RAW)
+    lines.append("")
     lines.append("## 规则集")
     lines.append("")
     lines.append("| 规则集 | Surge | Shadowrocket | Loon | Quantumult X | Clash |")
@@ -388,6 +394,63 @@ def gen_readme(data, order):
     lines.append("1. 改域名列表")
     lines.append("2. 运行 `python3 generate.py`，`rule/` 下的文件和 README 会自动重新生成")
     lines.append("3. 提交推送，各个客户端按上面写的更新间隔自动拉新规则")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def gen_surge_config(data, order):
+    """Surge 配置模板：引用本仓库的规则集，分组走不同的策略组"""
+    ai = [n for n in order if n not in
+          ("Telegram", "Google", "Streaming", "AdBlock")]
+    lines = []
+    lines.append("# Surge 配置模板")
+    lines.append("#")
+    lines.append("# 规则集来自本仓库：%s" % REPO)
+    lines.append("# 配置地址：%s/config/Surge.conf" % RAW)
+    lines.append("#")
+    lines.append("# 使用方法：")
+    lines.append("# 1. 把 [Proxy] 一段换成你自己的节点，或导入订阅（节点会自动出现）")
+    lines.append("# 2. 其他不用动；想换策略组，在 [Proxy Group] 里改")
+    lines.append("")
+    lines.append("[General]")
+    lines.append("loglevel = notify")
+    lines.append("ipv6 = false")
+    lines.append("skip-proxy = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, *.crashlytics.com")
+    lines.append("bypass-system = true")
+    lines.append("dns-server = 119.29.29.29, 223.5.5.5")
+    lines.append("")
+    lines.append("[Proxy]")
+    lines.append("# 在这里填你的节点，例如：")
+    lines.append("# 香港节点 = vmess, 1.2.3.4, 443, username=xxx, ws=true, tls=true")
+    lines.append("# 也可以直接导入订阅，节点会自动出现在这里")
+    lines.append("")
+    lines.append("[Proxy Group]")
+    lines.append("PROXY = select, DIRECT")
+    lines.append("AI = select, PROXY, DIRECT")
+    lines.append("Streaming = select, PROXY, DIRECT")
+    lines.append("Telegram = select, PROXY, DIRECT")
+    lines.append("Google = select, PROXY, DIRECT")
+    lines.append("")
+    lines.append("[Rule]")
+    lines.append("# AI 服务")
+    for n in ai:
+        lines.append("RULE-SET,%s/rule/Surge/%s/%s.list,AI" % (RAW, n, n))
+    lines.append("")
+    lines.append("# Telegram")
+    lines.append("RULE-SET,%s/rule/Surge/Telegram/Telegram.list,Telegram" % RAW)
+    lines.append("")
+    lines.append("# Google")
+    lines.append("RULE-SET,%s/rule/Surge/Google/Google.list,Google" % RAW)
+    lines.append("")
+    lines.append("# 流媒体")
+    lines.append("RULE-SET,%s/rule/Surge/Streaming/Streaming.list,Streaming" % RAW)
+    lines.append("")
+    lines.append("# 去广告")
+    lines.append("RULE-SET,%s/rule/Surge/AdBlock/AdBlock.list,REJECT" % RAW)
+    lines.append("")
+    lines.append("# 兜底")
+    lines.append("GEOIP,CN,DIRECT")
+    lines.append("FINAL,PROXY")
     lines.append("")
     return "\n".join(lines)
 
@@ -419,9 +482,13 @@ def main():
             total_readmes += 1
     with open(os.path.join(BASE, "README.md"), "w", encoding="utf-8") as f:
         f.write(gen_readme(data, order))
+    cfg_dir = os.path.join(BASE, "config")
+    os.makedirs(cfg_dir, exist_ok=True)
+    with open(os.path.join(cfg_dir, "Surge.conf"), "w", encoding="utf-8") as f:
+        f.write(gen_surge_config(data, order))
     total_rules = sum(len(v) for v in data.values())
     print("规则集：%d 个，共 %d 条" % (len(data), total_rules))
-    print("文件：%d 个规则文件 + %d 个规则集 README + 主 README.md"
+    print("文件：%d 个规则文件 + %d 个规则集 README + 主 README.md + config/Surge.conf"
           % (total_files, total_readmes))
     for name in sorted(data):
         c = counts(data[name])

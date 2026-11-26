@@ -6,6 +6,12 @@
 
 https://github.com/haoyunlai888888/Rules/tree/main/rule
 
+## 配置模板
+
+Surge 配置（已引用全部规则集，导入后把 [Proxy] 换成你自己的节点）：
+
+https://raw.githubusercontent.com/haoyunlai888888/Rules/main/config/Surge.conf
+
 ## 规则集
 
 | 规则集 | Surge | Shadowrocket | Loon | Quantumult X | Clash |
