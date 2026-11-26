@@ -1,0 +1,17 @@
+# NAME: Zhipu
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# HOST: 0
+
+# HOST-SUFFIX: 3
+
+# TOTAL: 3
+
+HOST-SUFFIX,bigmodel.cn,Zhipu
+HOST-SUFFIX,chatglm.cn,Zhipu
+HOST-SUFFIX,zhipuai.cn,Zhipu

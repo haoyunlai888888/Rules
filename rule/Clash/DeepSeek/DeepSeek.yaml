@@ -1,0 +1,16 @@
+# NAME: DeepSeek
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# DOMAIN: 0
+
+# DOMAIN-SUFFIX: 1
+
+# TOTAL: 1
+
+payload:
+  - DOMAIN-SUFFIX,deepseek.com

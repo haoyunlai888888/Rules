@@ -1,0 +1,16 @@
+# NAME: Cohere
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# HOST: 0
+
+# HOST-SUFFIX: 2
+
+# TOTAL: 2
+
+HOST-SUFFIX,cohere.ai,Cohere
+HOST-SUFFIX,cohere.com,Cohere

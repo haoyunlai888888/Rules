@@ -1,0 +1,63 @@
+# NAME: AdBlock
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# HOST: 0
+
+# HOST-SUFFIX: 49
+
+# TOTAL: 49
+
+HOST-SUFFIX,adform.net,AdBlock
+HOST-SUFFIX,adjust.com,AdBlock
+HOST-SUFFIX,adnxs.com,AdBlock
+HOST-SUFFIX,ads.amazon.com,AdBlock
+HOST-SUFFIX,ads.yahoo.com,AdBlock
+HOST-SUFFIX,adsafeprotected.com,AdBlock
+HOST-SUFFIX,adservice.google.com,AdBlock
+HOST-SUFFIX,adsrvr.org,AdBlock
+HOST-SUFFIX,advertising.com,AdBlock
+HOST-SUFFIX,amazon-adsystem.com,AdBlock
+HOST-SUFFIX,amplitude.com,AdBlock
+HOST-SUFFIX,applovin.com,AdBlock
+HOST-SUFFIX,appsflyer.com,AdBlock
+HOST-SUFFIX,branch.io,AdBlock
+HOST-SUFFIX,chartbeat.com,AdBlock
+HOST-SUFFIX,cloudflareinsights.com,AdBlock
+HOST-SUFFIX,cpro.baidu.com,AdBlock
+HOST-SUFFIX,crazyegg.com,AdBlock
+HOST-SUFFIX,criteo.com,AdBlock
+HOST-SUFFIX,doubleclick.net,AdBlock
+HOST-SUFFIX,doubleverify.com,AdBlock
+HOST-SUFFIX,dup.baidustatic.com,AdBlock
+HOST-SUFFIX,fullstory.com,AdBlock
+HOST-SUFFIX,google-analytics.com,AdBlock
+HOST-SUFFIX,googleadservices.com,AdBlock
+HOST-SUFFIX,googlesyndication.com,AdBlock
+HOST-SUFFIX,googletagmanager.com,AdBlock
+HOST-SUFFIX,googletagservices.com,AdBlock
+HOST-SUFFIX,hotjar.com,AdBlock
+HOST-SUFFIX,inmobi.com,AdBlock
+HOST-SUFFIX,logrocket.com,AdBlock
+HOST-SUFFIX,mathtag.com,AdBlock
+HOST-SUFFIX,mixpanel.com,AdBlock
+HOST-SUFFIX,moatads.com,AdBlock
+HOST-SUFFIX,mopub.com,AdBlock
+HOST-SUFFIX,mouseflow.com,AdBlock
+HOST-SUFFIX,newrelic.com,AdBlock
+HOST-SUFFIX,openx.net,AdBlock
+HOST-SUFFIX,optimizely.com,AdBlock
+HOST-SUFFIX,outbrain.com,AdBlock
+HOST-SUFFIX,pos.baidu.com,AdBlock
+HOST-SUFFIX,pubmatic.com,AdBlock
+HOST-SUFFIX,quantserve.com,AdBlock
+HOST-SUFFIX,rubiconproject.com,AdBlock
+HOST-SUFFIX,scorecardresearch.com,AdBlock
+HOST-SUFFIX,segment.com,AdBlock
+HOST-SUFFIX,smartadserver.com,AdBlock
+HOST-SUFFIX,taboola.com,AdBlock
+HOST-SUFFIX,unityads.unity3d.com,AdBlock

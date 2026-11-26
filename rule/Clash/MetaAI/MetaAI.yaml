@@ -1,0 +1,22 @@
+# NAME: MetaAI
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# DOMAIN: 0
+
+# DOMAIN-SUFFIX: 7
+
+# TOTAL: 7
+
+payload:
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai

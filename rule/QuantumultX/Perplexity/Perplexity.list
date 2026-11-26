@@ -1,0 +1,19 @@
+# NAME: Perplexity
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# HOST: 2
+
+# HOST-SUFFIX: 3
+
+# TOTAL: 5
+
+HOST,ppl-ai-file-upload.s3.amazonaws.com,Perplexity
+HOST,pplx-res.cloudinary.com,Perplexity
+HOST-SUFFIX,perplexity.ai,Perplexity
+HOST-SUFFIX,perplexity.com,Perplexity
+HOST-SUFFIX,pplx.ai,Perplexity

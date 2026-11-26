@@ -1,0 +1,63 @@
+# NAME: AdBlock
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# DOMAIN: 0
+
+# DOMAIN-SUFFIX: 49
+
+# TOTAL: 49
+
+DOMAIN-SUFFIX,adform.net
+DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,ads.amazon.com
+DOMAIN-SUFFIX,ads.yahoo.com
+DOMAIN-SUFFIX,adsafeprotected.com
+DOMAIN-SUFFIX,adservice.google.com
+DOMAIN-SUFFIX,adsrvr.org
+DOMAIN-SUFFIX,advertising.com
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,applovin.com
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-SUFFIX,branch.io
+DOMAIN-SUFFIX,chartbeat.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,cpro.baidu.com
+DOMAIN-SUFFIX,crazyegg.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleverify.com
+DOMAIN-SUFFIX,dup.baidustatic.com
+DOMAIN-SUFFIX,fullstory.com
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googletagservices.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,logrocket.com
+DOMAIN-SUFFIX,mathtag.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,moatads.com
+DOMAIN-SUFFIX,mopub.com
+DOMAIN-SUFFIX,mouseflow.com
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,optimizely.com
+DOMAIN-SUFFIX,outbrain.com
+DOMAIN-SUFFIX,pos.baidu.com
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,quantserve.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,smartadserver.com
+DOMAIN-SUFFIX,taboola.com
+DOMAIN-SUFFIX,unityads.unity3d.com

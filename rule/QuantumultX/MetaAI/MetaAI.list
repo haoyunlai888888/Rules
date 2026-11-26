@@ -1,0 +1,21 @@
+# NAME: MetaAI
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 02:49:30
+
+# HOST: 0
+
+# HOST-SUFFIX: 7
+
+# TOTAL: 7
+
+HOST-SUFFIX,atmeta.com,MetaAI
+HOST-SUFFIX,llama.com,MetaAI
+HOST-SUFFIX,meta.ai,MetaAI
+HOST-SUFFIX,meta.com,MetaAI
+HOST-SUFFIX,metaaiusercontent.com,MetaAI
+HOST-SUFFIX,metaaivm.com,MetaAI
+HOST-SUFFIX,muse.ai,MetaAI
