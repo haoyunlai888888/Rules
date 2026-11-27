@@ -4,13 +4,16 @@
 
 # REPO: https://github.com/haoyunlai888888/Rules
 
-# UPDATED: 2026-11-27 03:15:15
+# UPDATED: 2026-11-27 13:16:30
 
 # HOST: 0
 
-# HOST-SUFFIX: 2
+# HOST-SUFFIX: 5
 
-# TOTAL: 2
+# TOTAL: 5
 
 HOST-SUFFIX,grok.com,Grok
+HOST-SUFFIX,grok.x.com,Grok
+HOST-SUFFIX,grokbot.com,Grok
+HOST-SUFFIX,grokipedia.com,Grok
 HOST-SUFFIX,x.ai,Grok

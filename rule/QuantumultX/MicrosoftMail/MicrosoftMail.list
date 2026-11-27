@@ -1,0 +1,33 @@
+# NAME: MicrosoftMail
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 13:16:30
+
+# HOST: 0
+
+# HOST-SUFFIX: 19
+
+# TOTAL: 19
+
+HOST-SUFFIX,hotmail,MicrosoftMail
+HOST-SUFFIX,hotmail.co,MicrosoftMail
+HOST-SUFFIX,hotmail.com,MicrosoftMail
+HOST-SUFFIX,hotmail.eu,MicrosoftMail
+HOST-SUFFIX,hotmail.net,MicrosoftMail
+HOST-SUFFIX,hotmail.org,MicrosoftMail
+HOST-SUFFIX,live.com,MicrosoftMail
+HOST-SUFFIX,live.com.au,MicrosoftMail
+HOST-SUFFIX,microsoft.com,MicrosoftMail
+HOST-SUFFIX,msn.com,MicrosoftMail
+HOST-SUFFIX,mymicrosoft.com,MicrosoftMail
+HOST-SUFFIX,office.com,MicrosoftMail
+HOST-SUFFIX,office365-net.cn,MicrosoftMail
+HOST-SUFFIX,office365.cn,MicrosoftMail
+HOST-SUFFIX,office365.com,MicrosoftMail
+HOST-SUFFIX,outlook.cn,MicrosoftMail
+HOST-SUFFIX,outlook.com,MicrosoftMail
+HOST-SUFFIX,s-microsoft.com,MicrosoftMail
+HOST-SUFFIX,s-msn.com,MicrosoftMail

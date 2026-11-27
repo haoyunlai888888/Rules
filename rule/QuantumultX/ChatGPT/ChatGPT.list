@@ -1,0 +1,38 @@
+# NAME: ChatGPT
+
+# AUTHOR: haoyunlai888888
+
+# REPO: https://github.com/haoyunlai888888/Rules
+
+# UPDATED: 2026-11-27 13:16:30
+
+# HOST: 10
+
+# HOST-SUFFIX: 14
+
+# TOTAL: 24
+
+HOST,browser-intake-datadoghq.com,ChatGPT
+HOST,o33249.ingest.sentry.io,ChatGPT
+HOST,o33249.ingest.us.sentry.io,ChatGPT
+HOST,openai.qualtrics.com,ChatGPT
+HOST,openaiapi-site.azureedge.net,ChatGPT
+HOST,openaiassets.blob.core.windows.net,ChatGPT
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,ChatGPT
+HOST,openaicom.imgix.net,ChatGPT
+HOST,openaicomproductionae4b.blob.core.windows.net,ChatGPT
+HOST,production-openaicom-storage.azureedge.net,ChatGPT
+HOST-SUFFIX,chat.com,ChatGPT
+HOST-SUFFIX,chatgpt.com,ChatGPT
+HOST-SUFFIX,chatgpt.livekit.cloud,ChatGPT
+HOST-SUFFIX,chatgpt.site,ChatGPT
+HOST-SUFFIX,crixet.com,ChatGPT
+HOST-SUFFIX,host.livekit.cloud,ChatGPT
+HOST-SUFFIX,oaistatic.com,ChatGPT
+HOST-SUFFIX,oaistatsig.com,ChatGPT
+HOST-SUFFIX,oaiusercontent.com,ChatGPT
+HOST-SUFFIX,openai.com,ChatGPT
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,ChatGPT
+HOST-SUFFIX,openai.org,ChatGPT
+HOST-SUFFIX,sora.com,ChatGPT
+HOST-SUFFIX,turn.livekit.cloud,ChatGPT

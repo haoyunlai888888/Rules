@@ -4,14 +4,16 @@
 
 # REPO: https://github.com/haoyunlai888888/Rules
 
-# UPDATED: 2026-11-27 03:15:15
+# UPDATED: 2026-11-27 13:16:30
 
-# DOMAIN: 1
+# DOMAIN: 3
 
 # DOMAIN-SUFFIX: 18
 
-# TOTAL: 19
+# TOTAL: 21
 
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
